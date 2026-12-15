@@ -8,7 +8,10 @@ brew install --cask arizakevin/tap/<tool>
 
 | Tool | What it does | Install |
 |---|---|---|
+| [ScrollFlip](https://www.chelonelabs.xyz/tools/scrollflip) | Natural scrolling for the trackpad, traditional for the mouse | `brew install --cask arizakevin/tap/scrollflip` |
+| [Chocolate](https://www.chelonelabs.xyz/tools/chocolate) | Keeps the Mac awake, also with the lid closed | `brew install --cask arizakevin/tap/chocolate` |
+| [Timeglade](https://www.chelonelabs.xyz/tools/timeglade) | Automatic time tracker for projects, apps and websites | `brew install --cask arizakevin/tap/timeglade` |
 
-Each tool is signed with a Developer ID, notarized by Apple, and updates itself. Casks are added here on each tool's release day.
+Each tool is signed with a Developer ID, notarized by Apple, and updates itself.
 
 Problems with a tool belong in that tool's own repository. Problems with a cask can go here.
