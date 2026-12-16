@@ -1,6 +1,6 @@
 cask "chocolate" do
-  version "1.0.0"
-  sha256 "1cdf9abfb43af8a464e4528a5d431bd2c082bec37f3db637d9c838b3cf8d35a2"
+  version "1.0.1"
+  sha256 "7a3687eafd138bcd1fe2527a84785bf0a107969d645d1bc072c47bf1413d667c"
 
   url "https://github.com/arizakevin/chocolate/releases/download/v#{version}/Chocolate.zip"
   name "Chocolate"
