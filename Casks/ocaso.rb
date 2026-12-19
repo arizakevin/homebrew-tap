@@ -1,6 +1,6 @@
 cask "ocaso" do
-  version "1.0.1"
-  sha256 "e47c1a9913ca5304b9c94a6465e823a89b763169bfa0531613b8e716c3a414cd"
+  version "1.0.2"
+  sha256 "2d3a98a05f246116a0c3b0f2e972fad08ea31cda837f5109cc711a1cbc31f9aa"
 
   url "https://github.com/arizakevin/ocaso/releases/download/v#{version}/Ocaso.zip"
   name "Ocaso"
